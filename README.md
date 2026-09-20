@@ -165,6 +165,6 @@ Through this project, I explored:
 
 ## Author
 
-Akshith Kumar Sakinala
+Sumayya Harmain
 
-B.Tech CSE (AI & ML) | VNR VJIET
+B.Tech CSE | CMRIT
