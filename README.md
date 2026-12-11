@@ -163,8 +163,4 @@ Through this project, I explored:
 
 ---
 
-## Author
 
-Sumayya Harmain
-
-B.Tech CSE | CMRIT
